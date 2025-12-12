@@ -1,39 +1,29 @@
 from django.shortcuts import render
 from apps.settings.models import Settings
 
-# Create your views here.
+def get_settings():
+    return Settings.objects.last()  # безопасный универсальный метод
+
 def index(request):
-    settings = Settings.objects.latest("id")
-    return render(request,'index.html',locals())
+    settings = get_settings()
+    return render(request, 'index.html', {"settings": settings})
 
 def contact(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'contact-us.html', locals())
+    settings = get_settings()
+    return render(request, 'contact-us.html', {"settings": settings})
 
 def about(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'about.html', locals())
+    settings = get_settings()
+    return render(request, 'about.html', {"settings": settings})
 
-def gallery(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'gallery.html', locals())
+def gallery_masonry(request):
+    settings = get_settings()
+    return render(request, 'gallery-masonry.html', {"settings": settings})
 
 def book_table(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'book-table.html', locals())
+    settings = get_settings()
+    return render(request, 'book-table.html', {"settings": settings})
 
 def blog_list(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'blog-list.html' , locals())
-
-def blog_deteils(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'blog-deteils.html' , locals())
-
-def menu(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'menu.html', locals())
-
-def chef(request):
-    settings = Settings.objects.latest("id")
-    return render(request, 'chef.html', locals())
+    settings = get_settings()
+    return render(request, 'blog-list.html', {"settings": settings})

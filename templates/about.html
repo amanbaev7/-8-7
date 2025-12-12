@@ -1,5 +1,5 @@
 
-{% extends 'include/hompage.html' %}
+{% extends 'include/homepage.html' %}
 {% load static %}
 {% block content%}
 
@@ -71,7 +71,7 @@
                 <div class="main-box clearfix">
                     <!--Logo-->
                     <div class="logo-box">
-                         <div class="logo"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="images/logo.png" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
+                         <div class="logo"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="{% static 'images/logo.png' %}" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
                     </div>
 
                     <div class="nav-box clearfix">
@@ -85,7 +85,7 @@
                                             <li><a href="../Restoria-2-Standard-Hero/index.html">Home 2 - Standard Hero</a></li>
                                             <li><a href="index.html">Home 3 - Video Hero</a></li>
                                             <li><a href="../Restoria-4-Category-Hero/index.html">Home 4 - Category Hero</a></li>
-                                            <li><a href="../Restoria-5-Rollingimages-Hero-Center-Header/index.html">Home 5 - Rolling Images</a></li>
+                                            <li><a href="../Restoria-5-Rolling{% static 'images-Hero-Center-Header/index.html">Home 5 - Rolling {% static 'Images</a></li>
                                         </ul>
                                     </li>
                                     <li class="dropdown has-mega-menu"><a href="menu-list-1.html">Menus</a>
@@ -96,19 +96,19 @@
                                                         <div class="auto-container">
                                                             <div class="row clearfix">
                                                                 <div class="menu-block col-lg-3 col-md-6 col-sm-6">
-                                                                    <div class="image"><a href="menu-list-1.html"><img src="images/resource/menu-1-thumb.jpg" alt="image"></a></div>
+                                                                    <div class="image"><a href="menu-list-1.html"><img src="{% static 'images/resource/menu-1-thumb.jpg' %} " alt="image"></a></div>
                                                                     <div class="title"><a href="menu-list-1.html">Menu list 1</a></div>
                                                                 </div>
                                                                 <div class="menu-block col-lg-3 col-md-6 col-sm-6">
-                                                                    <div class="image"><a href="menu-list-2.html"><img src="images/resource/menu-2-thumb.jpg" alt="image"></a></div>
+                                                                    <div class="image"><a href="menu-list-2.html"><img src="{% static 'images/resource/menu-2-thumb.jpg' %} " alt="image"></a></div>
                                                                     <div class="title"><a href="menu-list-2.html">Menu list 2</a></div>
                                                                 </div>
                                                                 <div class="menu-block col-lg-3 col-md-6 col-sm-6">
-                                                                    <div class="image"><a href="menu-list-3.html"><img src="images/resource/menu-3-thumb.jpg" alt="image"></a></div>
+                                                                    <div class="image"><a href="menu-list-3.html"><img src="{% static 'images/resource/menu-3-thumb.jpg' %} " alt="image"></a></div>
                                                                     <div class="title"><a href="menu-list-3.html">Menu list 3</a></div>
                                                                 </div>
                                                                 <div class="menu-block col-lg-3 col-md-6 col-sm-6">
-                                                                    <div class="image"><a href="menu-list-4.html"><img src="images/resource/menu-4-thumb.jpg" alt="image"></a></div>
+                                                                    <div class="image"><a href="menu-list-4.html"><img src="{% static 'images/resource/menu-4-thumb.jpg' %} " alt="image"></a></div>
                                                                     <div class="title"><a href="menu-list-4.html">Menu list 4</a></div>
                                                                 </div>
                                                             </div>
@@ -195,7 +195,7 @@
         <!-- Hidden Bar Wrapper -->
         <div class="inner-box">
             <div class="cross-icon hidden-bar-closer"><span class="far fa-close"></span></div>
-            <div class="logo-box"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="images/resource/sidebar-logo.png" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
+            <div class="logo-box"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="{% static 'images/resource/sidebar-logo.png' %}" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
             
             <!-- .Side-menu -->
             <div class="side-menu">
@@ -206,7 +206,7 @@
                                             <li><a href="../Restoria-2-Standard-Hero/index.html">Home 2 - Standard Hero</a></li>
                                             <li><a href="index.html">Home 3 - Video Hero</a></li>
                                             <li><a href="../Restoria-4-Category-Hero/index.html">Home 4 - Category Hero</a></li>
-                                            <li><a href="../Restoria-5-Rollingimages-Hero-Center-Header/index.html">Home 5 - Rolling Images</a></li>
+                                            <li><a href="../Restoria-5-Rolling{% static 'images-Hero-Center-Header/index.html">Home 5 - Rolling {% static 'Images</a></li>
                         </ul>
                     </li>
                     <li class="dropdown"><a href="menu-list-1.html">Menus</a>
@@ -253,8 +253,8 @@
     <section class="info-bar">
         <div class="inner-box">
             <div class="cross-icon"><span class="far fa-close"></span></div>
-            <div class="image-box"><img src="images/resource/sidebar-image.jpg" alt="image" title=""></div>
-            <div class="logo-box"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="images/resource/sidebar-logo.png" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
+            <div class="image-box"><img src="{% static 'images/resource/sidebar-image.jpg' %} " alt="image" title=""></div>
+            <div class="logo-box"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="{% static 'images/resource/sidebar-logo.png' %}" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
 
             <h5>Visit Us</h5>
             <ul class="info">
@@ -272,7 +272,7 @@
 
     <!-- Inner Banner Section -->
     <section class="inner-banner">
-        <div class="image-layer" style="background-image: url(images/background/banner-image-1.jpg);"></div>
+        <div class="image-layer" style="background-image: url"{% static 'images/background/banner-image-1.jpg' %}"></div>
         <div class="auto-container">
             <div class="inner">
                 <h1>About Us</h1>
@@ -302,7 +302,7 @@
 
                             <div class="feature-info-box">
                                 <div class="feature-title">
-                                    <img src="images/resource/hygienic.png" alt="image">
+                                    <img src="{% static 'images/resource/hygienic.png' %}" alt="image">
                                     <h6>Hygienic <br> Food </h6>
                                 </div>
                                 <div class="infotext"> Lorem Ipsum is simply dummy text of the printing and type setting dummy text.</div>
@@ -310,7 +310,7 @@
 
                             <div class="feature-info-box">
                                 <div class="feature-title">
-                                    <img src="images/resource/ambiance.png" alt="image">
+                                    <img src="{% static 'images/resource/ambiance.png' %}" alt="image">
                                     <h6>fresh <br> Ambience </h6>
                                 </div>
                                 <div class="infotext"> Lorem Ipsum is simply dummy text of the printing and type setting dummy text.</div>
@@ -337,8 +337,8 @@
                 <!--Col-->
                 <div class="image-col col-xl-6 col-lg-6 col-md-12 col-sm-12">
                     <div class="inner wow fadeInRight" data-wow-duration="1500ms" data-wow-delay="0ms">
-                        <div class="images parallax-scene-1">
-                            <div class="image" data-depth="0.15"><img src="images/resource/image-1.jpg" alt="image"></div>
+                        <div class="{% static 'images parallax-scene-1">
+                            <div class="image" data-depth="0.15"><img src="{% static 'images/resource/image-1.jpg' %} " alt="image"></div>
                         </div>
                     </div>
                 </div>
@@ -350,8 +350,8 @@
 
     <!--Intro Section-->
     <section class="intro-section ">
-        <div class="intro-anim-image"><img src="images/resource/abt_dish.png" alt="image"></div>
-        <div class="image-layer" style="background-image: url(images/background/video_bg.jpg);"></div>
+        <div class="intro-anim-image"><img src="{% static 'images/resource/abt_dish.png' %}" alt="image"></div>
+        <div class="image-layer" style="background-image: url"{% static 'images/background/video_bg.jpg' %}"></div>
         <div class="auto-container">
             <div class="content-box">
                 <div class="play-btn"><a href="https://www.youtube.com/watch?v=dZ9O_l1dIzs" class="lightbox-image theme-btn"><span class="icon fa-sharp-duotone fa-solid fa-play"><i class="ripple"></i></span></a></div>
@@ -370,7 +370,7 @@
                 <!--Block-->
                 <div class="why-block-two col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
                     <div class="inner-box wow fadeInUp" data-wow-duration="1500ms" data-wow-delay="0ms">
-                        <div class="image-box"><img src="images/resource/why1.jpg" alt=""></div>
+                        <div class="image-box"><img src="{% static 'images/resource/why1.jpg' %} " alt=""></div>
                         <div class="over-box">
                             <h6>skilled chef</h6>
                         </div>
@@ -380,7 +380,7 @@
                 <!--Block-->
                 <div class="why-block-two col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
                     <div class="inner-box wow fadeInUp" data-wow-duration="1500ms" data-wow-delay="300ms">
-                        <div class="image-box"><img src="images/resource/why2.jpg" alt=""></div>
+                        <div class="image-box"><img src="{% static 'images/resource/why2.jpg' %} " alt=""></div>
                         <div class="over-box">
                             <h6>hygienic food</h6>
                         </div>
@@ -390,7 +390,7 @@
                 <!--Block-->
                 <div class="why-block-two col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
                     <div class="inner-box wow fadeInUp" data-wow-duration="1500ms" data-wow-delay="600ms">
-                        <div class="image-box"><img src="images/resource/why3.jpg" alt=""></div>
+                        <div class="image-box"><img src="{% static 'images/resource/why3.jpg' %} " alt=""></div>
                         <div class="over-box">
                             <h6>Fresh ambience</h6>
                         </div>
@@ -400,7 +400,7 @@
                 <!--Block-->
                 <div class="why-block-two col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
                     <div class="inner-box wow fadeInUp" data-wow-duration="1500ms" data-wow-delay="900ms">
-                        <div class="image-box"><img src="images/resource/why4.jpg" alt=""></div>
+                        <div class="image-box"><img src="{% static 'images/resource/why4.jpg' %} " alt=""></div>
                         <div class="over-box">
                             <h6>secreat recipe</h6>
                         </div>
@@ -469,20 +469,20 @@
                 <!--Block-->
                 <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12 ">
                     <div class="chef-image image1 parallax-scene-2 " >
-                        <img data-depth="0.15" src="images/resource/mainchef1.jpg" alt="image">
+                        <img data-depth="0.15" src="{% static 'images/resource/mainchef1.jpg' %} " alt="image">
                     </div>
                     <div class="round-stamp">
-                        <img data-depth="0.50" class="stamp_icon" src="images/resource/chefcap.png" alt="image">
+                        <img data-depth="0.50" class="stamp_icon" src="{% static 'images/resource/chefcap.png' %}" alt="image">
                     </div>
                 </div>
 
                 <!--Block-->
                 <div class="col-xl-4 col-lg-4 col-md-6 col-sm-12">
                     <div class="chef-image image2 parallax-scene-3">
-                        <img data-depth="0.50" src="images/resource/mainchef2.jpg" alt="image">
+                        <img data-depth="0.50" src="{% static 'images/resource/mainchef2.jpg' %} " alt="image">
                     </div>
                     <div class="chef-image image3 parallax-scene-4">
-                        <img data-depth="0.50" src="images/resource/mainchef3.jpg" alt="image">
+                        <img data-depth="0.50" src="{% static 'images/resource/mainchef3.jpg' %} " alt="image">
                     </div>
                 </div>
 
@@ -505,14 +505,14 @@
                     <div class="inner wow fadeInLeft" data-wow-duration="1500ms" data-wow-delay="0ms">
                         <div class="s-block alternate">
                             <div class="inner">
-                                <div class="icon-box"><img src="images/resource/s-icon-1.png" alt="image" title=""></div>
+                                <div class="icon-box"><img src="{% static 'images/resource/s-icon-1.png' %}" alt="image" title=""></div>
                                 <h6>party & <br> celebrations</h6>
                                 <div class="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry lorem Ipsum has been the industrys.</div>
                             </div>
                         </div>
                         <div class="s-block alternate">
                             <div class="inner">
-                                <div class="icon-box"><img src="images/resource/s-icon-2.png" alt="image" title=""></div>
+                                <div class="icon-box"><img src="{% static 'images/resource/s-icon-2.png' %}" alt="image" title=""></div>
                                 <h6>luxury <br> Fine Dining</h6>
                                 <div class="text">Simply dummy text of the printing and typesetting industry lorem Ipsum has been the industrys lorem Ipsum is.</div>
                             </div>
@@ -523,14 +523,14 @@
                     <div class="inner wow fadeInRight" data-wow-duration="1500ms" data-wow-delay="0ms">
                         <div class="s-block ">
                             <div class="inner">
-                                <div class="icon-box"><img src="images/resource/s-icon-3.png" alt="image" title=""></div>
+                                <div class="icon-box"><img src="{% static 'images/resource/s-icon-3.png' %}" alt="image" title=""></div>
                                 <h6>banquet <br> hall</h6>
                                 <div class="text">Printing and typeset industry lorem Ipsum has been lorem Ipsum is simply dummy typeset industry lorem Ipsum has been.</div>
                             </div>
                         </div>
                         <div class="s-block ">
                             <div class="inner">
-                                <div class="icon-box"><img src="images/resource/s-icon-4.png" alt="image" title=""></div>
+                                <div class="icon-box"><img src="{% static 'images/resource/s-icon-4.png' %}" alt="image" title=""></div>
                                 <h6>outdoor <br> catering</h6>
                                 <div class="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry lorem Ipsum has been the industrys.</div>
                             </div>
@@ -539,7 +539,7 @@
                 </div>
                 <div class="image-col col-lg-4 col-md-12 col-sm-12">
                     <div class="inner wow fadeInUp" data-wow-duration="1500ms" data-wow-delay="0ms">
-                        <div class="image-box"><img src="images/resource/service-image.png" alt="image" title=""></div>
+                        <div class="image-box"><img src="{% static 'images/resource/service-image.png' %}" alt="image" title=""></div>
                     </div>
                 </div>
             </div>
@@ -562,7 +562,7 @@
                             <div class="rating"><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span></div>
                             <div class="text">A perfect blend of mouthwatering dishes, warm atmosphere, and outstanding service. Every meal feels like a special occasion worth savoring!</div>
                             <div class="auth-info">
-                                <div class="image"><img src="images/resource/author-thumb-4.jpg" alt="image"></div>
+                                <div class="image"><img src="{% static 'images/resource/author-thumb-4.jpg' %} " alt="image"></div>
                                 <div class="auth-title">willium joe -<span class="location">New York</span> </div>
                             </div>
                         </div>
@@ -574,7 +574,7 @@
                             <div class="rating"><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span></div>
                             <div class="text">Every visit is a flavorful journey! Delicious food, elegant ambiance, and welcoming staff make this restaurant a true dining destination.</div>
                             <div class="auth-info">
-                                <div class="image"><img src="images/resource/author-thumb-5.jpg" alt="image"></div>
+                                <div class="image"><img src="{% static 'images/resource/author-thumb-5.jpg' %} " alt="image"></div>
                                 <div class="auth-title">Theresa Tin -<span class="location"> Chicago</span> </div>
                             </div>
                         </div>
@@ -586,7 +586,7 @@
                             <div class="rating"><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span></div>
                             <div class="text">From appetizers to desserts, every bite bursts with perfection. A cozy atmosphere and exceptional service make each visit unforgettable.</div>
                             <div class="auth-info">
-                                <div class="image"><img src="images/resource/author-thumb-6.jpg" alt="image"></div>
+                                <div class="image"><img src="{% static 'images/resource/author-thumb-6.jpg' %} " alt="image"></div>
                                 <div class="auth-title">Michel Byrd -<span class="location"> New York</span> </div>
                             </div>
                         </div>
@@ -598,7 +598,7 @@
                             <div class="rating"><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span></div>
                             <div class="text">The taste of food was really amazing, Wow ! outstanding dinner made by Mater chef John Rute, I never forget this delicious food experience.</div>
                             <div class="auth-info">
-                                <div class="image"><img src="images/resource/author-thumb-4.jpg" alt="image"></div>
+                                <div class="image"><img src="{% static 'images/resource/author-thumb-4.jpg' %} " alt="image"></div>
                                 <div class="auth-title">willium joe -<span class="location"> New York</span></div>
                             </div>
                         </div>
@@ -610,7 +610,7 @@
                             <div class="rating"><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span></div>
                             <div class="text">Hygienic food & fresh enviroment, everyone had a wonderful delite experience. It was FABULOUS! great experience at The Italian gourmet.</div>
                             <div class="auth-info">
-                                <div class="image"><img src="images/resource/author-thumb-5.jpg" alt="image"></div>
+                                <div class="image"><img src="{% static 'images/resource/author-thumb-5.jpg' %} " alt="image"></div>
                                 <div class="auth-title">Theresa Tin -<span class="location"> Chicago</span></div>
                             </div>
                         </div>
@@ -622,7 +622,7 @@
                             <div class="rating"><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span><span class="fa fa-star"></span></div>
                             <div class="text">Special treat to dine, It was wow experience food was really delicious! outstanding dinner made by Mater chef, food experience was unfogetable!</div>
                             <div class="auth-info">
-                                <div class="image"><img src="images/resource/author-thumb-6.jpg" alt="image"></div>
+                                <div class="image"><img src="{% static 'images/resource/author-thumb-6.jpg' %} " alt="image"></div>
                                 <div class="auth-title">Michel Byrd -<span class="location"> Denmark</span></div>
                             </div>
                         </div>
@@ -645,32 +645,32 @@
                 <div class="image-gallery-slider owl-theme owl-carousel">
                     <!--Slide Item-->
                     <div class="gallery-block">
-                        <div class="image"><a href="images/gallery/gallery-1-big.jpg" class="lightbox-image" data-fancybox="gallery"><img src="images/gallery/gallery-1-sm.jpg" alt="image"></a></div>
+                        <div class="image"><a href="{% static 'images/gallery/gallery-1-big.jpg' %} " class="lightbox-image" data-fancybox="gallery"><img src="{% static 'images/gallery/gallery-1-sm.jpg' %} " alt="image"></a></div>
                     </div>
 
                     <!--Slide Item-->
                     <div class="gallery-block">
-                        <div class="image"><a href="images/gallery/gallery-2-big.jpg" class="lightbox-image" data-fancybox="gallery"><img src="images/gallery/gallery-2-sm.jpg" alt="image"></a></div>
+                        <div class="image"><a href="{% static 'images/gallery/gallery-2-big.jpg' %} " class="lightbox-image" data-fancybox="gallery"><img src="{% static 'images/gallery/gallery-2-sm.jpg' %} " alt="image"></a></div>
                     </div>
 
                     <!--Slide Item-->
                     <div class="gallery-block">
-                        <div class="image"><a href="images/gallery/gallery-3-big.jpg" class="lightbox-image" data-fancybox="gallery"><img src="images/gallery/gallery-3-sm.jpg" alt="image"></a></div>
+                        <div class="image"><a href="{% static 'images/gallery/gallery-3-big.jpg' %} " class="lightbox-image" data-fancybox="gallery"><img src="{% static 'images/gallery/gallery-3-sm.jpg' %} " alt="image"></a></div>
                     </div>
 
                     <!--Slide Item-->
                     <div class="gallery-block">
-                        <div class="image"><a href="images/gallery/gallery-4-big.jpg" class="lightbox-image" data-fancybox="gallery"><img src="images/gallery/gallery-4-sm.jpg" alt="image"></a></div>
+                        <div class="image"><a href="{% static 'images/gallery/gallery-4-big.jpg' %} " class="lightbox-image" data-fancybox="gallery"><img src="{% static 'images/gallery/gallery-4-sm.jpg' %} " alt="image"></a></div>
                     </div>
 
                     <!--Slide Item-->
                     <div class="gallery-block">
-                        <div class="image"><a href="images/gallery/gallery-1-big.jpg" class="lightbox-image" data-fancybox="gallery"><img src="images/gallery/gallery-1-sm.jpg" alt="image"></a></div>
+                        <div class="image"><a href="{% static 'images/gallery/gallery-1-big.jpg' %} " class="lightbox-image" data-fancybox="gallery"><img src="{% static 'images/gallery/gallery-1-sm.jpg' %} " alt="image"></a></div>
                     </div>
 
                     <!--Slide Item-->
                     <div class="gallery-block">
-                        <div class="image"><a href="images/gallery/gallery-2-big.jpg" class="lightbox-image" data-fancybox="gallery"><img src="images/gallery/gallery-2-sm.jpg" alt="image"></a></div>
+                        <div class="image"><a href="{% static 'images/gallery/gallery-2-big.jpg' %} " class="lightbox-image" data-fancybox="gallery"><img src="{% static 'images/gallery/gallery-2-sm.jpg' %} " alt="image"></a></div>
                     </div>
 
                 </div>
@@ -687,7 +687,7 @@
                     <div class="footer-col info-col col-lg-6 col-md-12 col-sm-12">
                         <div class="inner wow fadeInUp" data-wow-delay="0ms" data-wow-duration="1500ms">
                             <div class="content">
-                                <div class="logo"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="images/logo.png" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
+                                <div class="logo"><a href="index.html" title="Restoria - Restaurants HTML Template"><img src="{% static 'images/logo.png' %}" alt="image" title="Restoria - Restaurants HTML Template"></a></div>
                                 <div class="info">
                                     <h6>visit us </h6>
                                     <ul>
@@ -723,13 +723,13 @@
                     <!--Footer Col-->
                     <div class="footer-col footer-image-col col-lg-3 col-md-6 col-sm-12">
                         <div class="footer-image">
-                            <img src="images/resource/footer-img-1.jpg" alt="image">
+                            <img src="{% static 'images/resource/footer-img-1.jpg' %} " alt="image">
                         </div>
                     </div>
                     <!--Footer Col-->
                     <div class="footer-col footer-image-col last col-lg-3 col-md-6 col-sm-12">
                         <div class="footer-image">
-                            <img src="images/resource/footer-img-2.jpg" alt="image">
+                            <img src="{% static 'images/resource/footer-img-2.jpg' %} " alt="image">
                         </div>
                     </div>
                 </div>
